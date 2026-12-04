@@ -6,8 +6,8 @@ Mechanical Engineering student at **NUST, Pakistan**, focused on **Product Desig
 
 | Project | Focus | Core Tools |
 | :--- | :--- | :--- |
-| [**AeroQuest**](https://github.com/sananazeem/aeroquest) | Aerodynamic dart design, lift/drag polar analysis & structural FEA | SolidWorks, ANSYS, FEA |
-| [**Team Salam UOL Chapter**](https://github.com/sananazeem/team-salam-uol-chapter) | Multidisciplinary CAD, Fluent CFD, controls & vision prototypes | Python, OpenCV, ANSYS Fluent, CAD |
+| [**AeroQuest**](https://github.com/sananazeem/aeroquest) | Aerodynamic dart design, lift/drag polar analysis & structural FEA of Fixed Wing RC Plane | SolidWorks, ANSYS, FEA |
+| [**Team Salam UOL Chapter**](https://github.com/sananazeem/team-salam-uol-chapter) | Multidisciplinary CAD, Fluent CFD, controls & vision prototyping of 6DoF Submersible Vehicle | Python, OpenCV, ANSYS Fluent, CAD |
 | [**CFD Simulations**](https://github.com/sananazeem/cfd-simulations) | CD nozzle, thermal pipe flow, entrance flow & numerical solvers | ANSYS Fluent, MATLAB, CalculiX |
 | [**Bicycle Crank Arm FEA**](https://github.com/sananazeem/bicycle-crank-arm-model-and-fea) | 3D CAD modeling & multi-iteration static structural FEA | SolidWorks, ANSYS Workbench |
 | [**Robotic Arm Assembly**](https://github.com/sananazeem/robotic-arm) | Multi-part motorized robotic arm 3D mechanical assembly | SolidWorks, Robotics CAD |
