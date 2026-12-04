@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Muhammad Sanan Azeem
 
-<!--
-**sananazeem/sananazeem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering student at **NUST, Pakistan**, focused on **Product Design & Development**, CAD/FEA/CFD simulation, and robotics in student engineering teams.
 
-Here are some ideas to get you started:
+## Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Focus | Core Tools |
+| :--- | :--- | :--- |
+| [**AeroQuest**](https://github.com/sananazeem/aeroquest) | Aerodynamic dart design, lift/drag polar analysis & structural FEA | SolidWorks, ANSYS, FEA |
+| [**Team Salam UOL Chapter**](https://github.com/sananazeem/team-salam-uol-chapter) | Multidisciplinary CAD, Fluent CFD, controls & vision prototypes | Python, OpenCV, ANSYS Fluent, CAD |
+| [**CFD Simulations**](https://github.com/sananazeem/cfd-simulations) | CD nozzle, thermal pipe flow, entrance flow & numerical solvers | ANSYS Fluent, MATLAB, CalculiX |
+| [**Bicycle Crank Arm FEA**](https://github.com/sananazeem/bicycle-crank-arm-model-and-fea) | 3D CAD modeling & multi-iteration static structural FEA | SolidWorks, ANSYS Workbench |
+| [**Robotic Arm Assembly**](https://github.com/sananazeem/robotic-arm) | Multi-part motorized robotic arm 3D mechanical assembly | SolidWorks, Robotics CAD |
+| [**Baja SAE Chassis FEA**](https://github.com/sananazeem/Baja_SAE_ChassisDesign_FEA) | Team 95 Piston Cup chassis design & structural analysis | CAD, Structural FEA |
+
+## Engineering Toolkit
+
+- **CAD & Design:** SolidWorks (Part Modeling, Assemblies, Engineering Drawings)
+- **Simulation & Analysis:** ANSYS Workbench (Static Structural FEA), ANSYS Fluent (CFD), CalculiX
+- **Programming & Controls:** Python, OpenCV, MATLAB
