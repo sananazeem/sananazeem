@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Sanan Azeem
 
-Mechanical Engineering student at **NUST, Pakistan**, focused on **Product Design & Development**, CAD/FEA/CFD simulation, and robotics in student engineering teams.
+Mechanical Engineering student at **NUST, Pakistan**, focused on **Computational Mechanics and Hands On Robotics**, CAD/FEA/CFD simulation, and robotics in student engineering teams.
 
 ## Featured Projects
 
