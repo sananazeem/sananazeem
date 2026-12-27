@@ -2,6 +2,8 @@
 
 Mechanical Engineering student at **NUST, Pakistan**, focused on **Computational Mechanics and Controls**, CAD/FEA/CFD simulation, and robotics in student engineering teams.
 
+🌐 **Portfolio Website:** [sananazeem.github.io](https://sananazeem.github.io/) — Projects, interactive 1-DOF TVC simulator, real bench logs & hardware demo videos.
+
 ## Featured Projects
 
 | Project | Focus | Core Tools |
